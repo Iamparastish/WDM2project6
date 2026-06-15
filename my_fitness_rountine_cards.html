@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        /* BOX MODEL - Har card ek box hai */
+        .card {
+            width: 250px;
+            /* Content width */
+            padding: 20px;
+            /* Content aur border ke beech space */
+            border: 3px solid #3498db;
+            /* Border */
+            margin: 15px;
+            /* Card aur card ke beech space */
+            float: left;
+            /* Cards side by side */
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 2px 2px 8px gray;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            transition: 0.3s;
+        }
+
+        /* Nayi row start karne ke liye */
+        .clear {
+            clear: both;
+            /* Float khatam, neeche wali row start */
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Fitness Routine Cards</h1>
+
+    <div class="card">
+        <h2>💪 Chest Day</h2>
+        <p>Bench Press: 3 sets x 12 reps</p>
+        <p>Push-ups: 3 sets x 20 reps</p>
+    </div>
+
+    <div class="card">
+        <h2>🦵 Leg Day</h2>
+        <p>Squats: 4 sets x 10 reps</p>
+        <p>Lunges: 3 sets x 15 reps</p>
+    </div>
+
+    <div class="card">
+        <h2>🏃 Cardio</h2>
+        <p>Running: 30 minutes</p>
+        <p>Jump Rope: 10 minutes</p>
+    </div>
+
+    <!-- Nayi row start karni hai to ye div lagao -->
+    <div class="clear"></div>
+
+    <div class="card">
+        <h2>🧘 Yoga</h2>
+        <p>Sun Salutation: 5 rounds</p>
+        <p>Plank: 1 minute x 3</p>
+    </div>
+
+</body>
+
+</html>
